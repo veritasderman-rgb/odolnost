@@ -60,7 +60,7 @@ Obsah je volně k použití pod licencí [CC BY 4.0](https://creativecommons.org
 - **Nedělám tu politickou kampaň.** Web nepropaguje žádnou stranu ani politika a neříká, koho volit.
 - **Nemapuji citlivá místa.** Nepíšu o konkrétních mostech, skladech ani závodech.
 - **Nevyzývám k udávání.** Když něco vypadá jako sabotáž, volejte 158 a nikoho sami neobviňujte.
-- **Nesbírám o vás víc, než je nutné.** Web nepoužívá cookies a návštěvnost měří jen anonymně. Podrobnosti jsou v [ochraně soukromí](/o-nas/ochrana-soukromi).
+- **Nesbírám o vás víc, než je nutné.** Cookies web ukládá jen s vaším souhlasem a základní návštěvnost měří souhrnně. Podrobnosti jsou v [ochraně soukromí](/o-nas/ochrana-soukromi).
 - **Chyby opravuji veřejně a s datem.** Seznam je na stránce [Opravy](/o-nas/opravy).
 
 ## Jak web vznikl

@@ -1,7 +1,7 @@
 ---
 title: "Ochrana soukromí"
 id: "V-03e"
-popis: "Nepoužíváme cookies, návštěvnost měříme jen souhrnně. Rodinný plán a kontrolní seznam zůstávají jen ve vašem prohlížeči. Přesně popisujeme, co měříme a co se děje s e-mailem."
+popis: "Bez vašeho souhlasu nepoužíváme cookies, návštěvnost měříme souhrnně. Rodinný plán a kontrolní seznam zůstávají jen ve vašem prohlížeči. Přesně popisujeme, co měříme a co se děje s e-mailem."
 obrazek: "/obrazky/clanky/o-nas-ochrana-soukromi.jpg"
 popisObrazku: "Zalepená obálka vedle zavřeného notebooku a klíčku"
 poradi: 6
@@ -13,7 +13,7 @@ zdroje:
     datum: "2026"
 autor: "Josef Pavlovic"
 recenze: "Čeká na právní kontrolu"
-revidovano: "2026-10-19"
+revidovano: "2026-12-08"
 stav: "navrh"
 ---
 
@@ -22,10 +22,10 @@ K nám lidé přicházejí s obavou. Proto o nich nechceme vědět víc, než je
 
 ## Stručně
 
-- **Žádné cookies.** Web nepoužívá cookies, a proto se vás neptá na souhlas s nimi.
-- **Žádné sledování napříč weby.** Nepoužíváme reklamní nástroje, sociální pluginy ani skripty a písma od třetích stran.
+- **Cookies jen s vaším souhlasem.** Bez souhlasu web žádné cookies neukládá. Když v liště kliknete na „Přijmout“, zapne se Google Analytics, které cookies používá.
+- **Žádná reklama.** Nepoužíváme reklamní nástroje ani sociální pluginy. Bez vašeho souhlasu nenačítáme žádné skripty ani písma od třetích stran.
 - **Rodinný plán, kontrolní seznam a průvodce zůstávají jen ve vašem prohlížeči.** Nic z toho, co vyplníte, se nám neodesílá.
-- **Návštěvnost měříme jen souhrnně** přes Vercel Web Analytics, bez cookies a bez ukládání IP adresy.
+- **Návštěvnost měříme souhrnně** přes Vercel Web Analytics, bez cookies a bez ukládání IP adresy. Podrobnější měření přes Google Analytics běží jen s vaším souhlasem.
 - **Podpora přes Stripe.** Pokud pošlete příspěvek, platbu zpracuje Stripe. Údaje o kartě nevidím.
 - **Newsletter jen s dvojím potvrzením.** Odhlásit se můžete kdykoli jedním kliknutím.
 
@@ -55,7 +55,7 @@ Po první návštěvě si prohlížeč může uložit kopii klíčových stráne
 
 ## Co měříme
 
-Potřebuji vědět, jestli web lidem pomáhá. Měřím proto **jen souhrnné počty** pomocí služby **Vercel Web Analytics**, kterou provozuje hosting webu (Vercel Inc.):
+Potřebuji vědět, jestli web lidem pomáhá. Základní měření dělám jen v **souhrnných počtech** pomocí služby **Vercel Web Analytics**, kterou provozuje hosting webu (Vercel Inc.):
 
 - kolik lidí navštívilo jednotlivé stránky,
 - odkud přišli (například ze sociální sítě nebo z webu partnera),
@@ -64,6 +64,16 @@ Potřebuji vědět, jestli web lidem pomáhá. Měřím proto **jen souhrnné po
 - souhrnné odpovědi na otázku „Cítíte se teď klidněji, stejně, nebo víc vystrašeně?“.
 
 Vercel Web Analytics nepoužívá cookies a neukládá vaši IP adresu. U každého zobrazení stránky zaznamená čas, adresu stránky, odkud jste přišli, přibližné místo (zemi a region), typ zařízení, operační systém a prohlížeč. Návštěvníka rozliší jen dočasným otiskem požadavku, který se po 24 hodinách zahodí. Nedokážu tak poznat, kdo jste, ani sledovat, co děláte na jiných webech. Vidím jen souhrnná čísla.
+
+### Google Analytics (jen s vaším souhlasem)
+
+Když v liště dole kliknete na „Přijmout“, načte se služba **Google Analytics 4** společnosti Google Ireland Limited. Ukazuje mi podrobněji, jak lidé web používají: které stránky čtou, jak dlouho a odkud přišli (například z jakého vyhledávání).
+
+- Google Analytics ukládá do vašeho prohlížeče cookies (například `_ga`) s náhodným identifikátorem, aby poznal opakovanou návštěvu.
+- IP adresy návštěvníků z EU Google Analytics 4 neukládá. Reklamní funkce mám vypnuté, údaje se nepoužívají k cílení reklamy.
+- Google může údaje zpracovávat i v USA, a to podle rámce pro ochranu osobních údajů mezi EU a USA (EU-US Data Privacy Framework).
+- Podrobné záznamy Google Analytics maže po 2 měsících, dál zůstávají jen souhrnná čísla.
+- **Právní základ:** váš souhlas. Když kliknete na „Odmítnout“, Google Analytics se vůbec nenačte. Souhlas můžete kdykoli změnit nebo odvolat odkazem **Nastavení cookies** v patičce webu.
 
 **Záznamy serveru.** Web běží na hostingu Vercel. Server může z bezpečnostních důvodů krátkodobě zaznamenávat technické údaje o přístupech (například IP adresu a čas), aby šlo odrazit útoky.
 
@@ -111,3 +121,5 @@ Stačí napsat na [josef@josefpavlovic.cz](mailto:josef@josefpavlovic.cz). Odpov
 ## Změny
 
 Pokud tyto zásady změníme, uvedeme u nich nové datum a změnu popíšeme. Historie změn je veřejná v repozitáři projektu.
+
+- **8. 12. 2026:** přidáno měření přes Google Analytics, které běží jen s vaším souhlasem (lišta při první návštěvě a odkaz Nastavení cookies v patičce).
