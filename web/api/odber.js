@@ -9,6 +9,21 @@
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
+// Omezení počtu požadavků z jedné adresy (v paměti instance).
+const LIMIT = { max: 5, okno: 10 * 60 * 1000 };
+const pokusy = new Map(); // ip -> [časy]
+
+function prekrocenLimit(req) {
+  const ip = String(req.headers['x-forwarded-for'] || req.socket?.remoteAddress || 'unknown').split(',')[0].trim();
+  const ted = Date.now();
+  if (pokusy.size > 5000) pokusy.clear();
+  const casy = (pokusy.get(ip) || []).filter((t) => ted - t < LIMIT.okno);
+  const moc = casy.length >= LIMIT.max;
+  if (!moc) casy.push(ted);
+  pokusy.set(ip, casy);
+  return moc;
+}
+
 async function nactiTelo(req) {
   if (req.body && typeof req.body === 'object') return req.body;
   const casti = [];
@@ -55,6 +70,7 @@ export default async function handler(req, res) {
   if (telo.web) return odpovez(req, res, 200, { ok: true });
   if (!EMAIL.test(email) || email.length > 254) return odpovez(req, res, 400, { chyba: 'Zkontrolujte prosím e-mailovou adresu.' });
   if (telo.souhlas !== 'ano') return odpovez(req, res, 400, { chyba: 'Pro odběr je potřeba souhlas se zasíláním.' });
+  if (prekrocenLimit(req)) return odpovez(req, res, 429, { chyba: 'Příliš mnoho pokusů. Zkuste to prosím později.' });
 
   try {
     const odpoved = await fetch('https://api.brevo.com/v3/contacts/doubleOptinConfirmation', {
